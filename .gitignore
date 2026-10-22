@@ -1,0 +1,11 @@
+# Lake build artifacts (olean, ir, c code, traces)
+/.lake/
+
+# Qwen Code session data
+/.qwen/
+
+# Dependencies of the golden-vector generator: `npm install` inside _golden recreates them
+/_golden/node_modules/
+
+# Clone of the upstream JavaScript reference, kept locally as the porting source
+/_ref_lz-string/

@@ -1,0 +1,14 @@
+name = "lzstring-lean"
+version = "0.1.0"
+defaultTargets = ["LZString", "lzstring_test", "lzstring_cli"]
+
+[[lean_lib]]
+name = "LZString"
+
+[[lean_exe]]
+name = "lzstring_test"
+root = "Main"
+
+[[lean_exe]]
+name = "lzstring_cli"
+root = "CLI"
